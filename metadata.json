@@ -1,0 +1,6 @@
+{
+  "name": "CampusVault — 大学課題ストレージ＆通知管理",
+  "description": "大学の課題名・提出期限・提出先を一元管理し、課題完了/未完了通知および期限間近のプッシュリマインダーを提供する学習ストレージアプリ。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
