@@ -4,7 +4,10 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(() => {
+export default defineConfig({
+  base: '/kadai-app/', // ← この1行を追加
+  plugins: [react()],
+  // ...元の記述が続くexport default defineConfig(() => {
   return {
     plugins: [
       react(),
